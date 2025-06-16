@@ -1,6 +1,21 @@
 # Navodila za postavitev okolja in zagon projekta ReverseAI
 
 ## Vzpostavitev brezžičnega delovanja
+
+### Priprava mape in Git
+  1. Najprej pripravimo mapo tako, da v terminalu zaženemo naslednja dva ukaza:
+
+    mkdir ReverseAI
+    cd ReverseAI
+
+  2. Kopiramo mapo z: 
+
+    git clone https://github.com/KrnjovsekNik/ReverseAI.git
+
+### Vzpostavitev Docker
+  1. Potrebno si je naložiti aplikacijo Docker Desktop na naslednji povezavi: https://www.docker.com/products/docker-desktop/
+  2. Pred zagonom aplikacije mora biti slednja aplikacija obvezno odprta
+
 ### Na telefon je potrebno naložiti:
   1. Aplikacijo IPWebcam
   2. Termux, povezava: https://f-droid.org/packages/com.termux/
@@ -10,14 +25,15 @@
   1. Zaženi IPWebcam in pritisni na gumb "Start server", da bo kamera delovala v ozadju
   2. Zaženi Mobilno dostopno točko na telefonu in se nanjo poveži na računalniku
   3. Zaženi Termux terminal in izvedi naslednje klice: 
-
     - samo ob prvem zagonu:
+
       termux-setup-storage
       pkg update && pkg upgrade
       pkg install python
       pip install paho-mqtt requests
 
     - ob vsakem zagon:
+
       cd /storage/emulated/0/Download/
 
   4. Na računalniku odpri "Anaconda prompt" in zaženi:
