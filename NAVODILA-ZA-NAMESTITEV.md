@@ -16,6 +16,14 @@
   1. Potrebno si je naložiti aplikacijo Docker Desktop na naslednji povezavi: https://www.docker.com/products/docker-desktop/
   2. Pred zagonom aplikacije mora biti slednja aplikacija obvezno odprta
 
+### Vzpostavitev okolja Python za zagon Python skript
+
+Potrebno si je naložiti okolje Anaconda (povezava: https://www.anaconda.com/download) ali katero drugo okolje za zagon python skript. Primer urejanja okolja in namestitev knjižnic za Anaconda:
+
+      conda create -n ovire_yolo python=3.10 -y
+      conda activate ovire_yolo
+      pip install ultralytics opencv-python notebook albumentations chardet charset_normalizer
+
 ### Na telefon je potrebno naložiti:
   1. Aplikacijo IPWebcam
   2. Termux, povezava: https://f-droid.org/packages/com.termux/
