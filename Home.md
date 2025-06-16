@@ -60,6 +60,6 @@
   8. Pogledaš še v IPWebcam in preveriš IP kamere, ki je izpisan na zaslonu
   9. Nato v Termux terminalu zaženeš 
 
-  python kamera.py --broker IP RAČUNALNIKA --cam_ip IP IN PREHOD (PORT) TELEFONA --delay ŠTEVILKA SEKUND MED VSAKO SLIKO
+  `python kamera.py --broker IP RAČUNALNIKA --cam_ip IP IN PREHOD (PORT) TELEFONA --delay ŠTEVILKA SEKUND MED VSAKO SLIKO`
 
  v tem ukazu argumente zapisane z velikimi črkami nadomestiš z ustreznimi podatki
