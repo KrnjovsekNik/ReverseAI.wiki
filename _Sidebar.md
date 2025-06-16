@@ -1,4 +1,4 @@
-## Pages
+## Strani
 
 ### [PROJEKTNE SPECIFIKACIJE](Projektne-specifikacije)
 
