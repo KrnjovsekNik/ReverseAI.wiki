@@ -1,6 +1,6 @@
 ## Pages
 
-### [PROJEKTNE SPECIFIKACIJE](Kratek-povzetek-projektnih-specifikacij)
+### [PROJEKTNE SPECIFIKACIJE](Projektne-specifikacije)
 
 ### [NAVODILA ZA NAMESTITEV](Navodila-za-namestitev)
 
