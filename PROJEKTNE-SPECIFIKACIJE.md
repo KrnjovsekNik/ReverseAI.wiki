@@ -1,7 +1,7 @@
 # Kratek povzetek projektnih specifikacij
 ## 1.1 Opredelitev namena študentskega projekta
 
-Namen našega projekta je razviti programski sistem, ki voznikom pomaga pri varni in natančni vzvratni vožnji. Projekt temelji na uporabi umetne inteligence za zaznavanje ovir in ocenjevanje njihove oddaljenosti. Sistem je posebej namenjen uporabnikom osebnih vozil, ki že imajo v vozilu vgrajen zaslon oziroma infotainment sistem. Ti uporabniki pogosto nimajo vgrajenega naprednega sistema za pomoč pri parkiranju ali pa si želijo izboljšati njegovo delovanje.
+Namen našega projekta je razviti programski sistem, ki voznikom pomaga pri varni in natančni vzvratni vožnji. Projekt temelji na uporabi umetne inteligence za zaznavanje ovir in ocenjevanje njihove oddaljenosti. Sistem je posebej namenjen uporabnikom osebnih vozil, ki že imajo v vozilu vgrajen zaslon oziroma infotainment sistem. Ciljna skupina uporabnikov so starejši ljudje, neizkušeni vozniki ter katerikoli vozniki, ki rabijo pomoč pri razni vožnji vzratno. Ti uporabniki pogosto nimajo vgrajenega naprednega sistema za pomoč pri parkiranju ali pa si želijo izboljšati njegovo delovanje.
 
 ### Glavne potrebe uporabnikov vključujejo:
  
