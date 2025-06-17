@@ -1,4 +1,4 @@
-## Parkiranje
+## 1. Parkiranje
 
 ### Kaj uporabnik želi narediti:
 Varno in natančno parkirati vozilo v označeno parkirno mesto s pomočjo kamere in opozorilnega sistema.
@@ -15,7 +15,7 @@ Varno in natančno parkirati vozilo v označeno parkirno mesto s pomočjo kamere
 ### Rezultat:
 Avto je uspešno parkiran, uporabnik se izogne trkom in ima dodatno samozavest pri parkiranju.
 
-## Manevriranje v ozkem prostoru
+## 2. Manevriranje v ozkem prostoru
 
 ### Kaj uporabnik želi narediti:
 Manevrirati vozilo na tesnem prostoru (npr. v garaži ali dvorišču), kjer je povečano tveganje za trk.
@@ -31,7 +31,7 @@ Manevrirati vozilo na tesnem prostoru (npr. v garaži ali dvorišču), kjer je p
 ### Rezultat:
 Uporabnik uspešno izvede kompleksno manevriranje brez stika z okolico.
 
-## Vzvratna vožnja na daljši razdalji
+## 3. Vzvratna vožnja na daljši razdalji
 
 ### Kaj uporabnik želi narediti:
 Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne ceste.
@@ -46,7 +46,7 @@ Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne c
 ### Rezultat:
 Uporabnik uspešno in varno izvede vzvratno vožnjo na daljši razdalji brez nevarnosti trka.
 
-## Speljevanje na cesto
+## 4. Speljevanje na cesto
 
 ### Kaj uporabnik želi narediti:
 Vzvratno zapeljati s parkirnega mesta (ali dvorišče in podobno) nazaj na prometno cesto brez trka v pešce ali vozila.
@@ -61,7 +61,7 @@ Vozilo se varno priključi v promet.
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
 
-## Paralelno parkiranje
+## 5. Paralelno parkiranje
 
 ### Kaj uporabnik želi narediti:
 Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
