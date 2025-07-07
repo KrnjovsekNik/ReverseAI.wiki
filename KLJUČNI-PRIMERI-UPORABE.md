@@ -60,7 +60,7 @@ Vozilo se varno priključi v promet.
 
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
-
+![](https://drive.google.com/file/d/13jkrp9DJazXz6Lq-_26vgInTc9tO8NAD/view?usp=drive_link)
 ## 5. Paralelno parkiranje
 
 ### Kaj uporabnik želi narediti:
