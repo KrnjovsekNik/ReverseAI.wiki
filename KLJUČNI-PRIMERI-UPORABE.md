@@ -60,12 +60,12 @@ Vozilo se varno priključi v promet.
 
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
-![](https://drive.google.com/file/d/13jkrp9DJazXz6Lq-_26vgInTc9tO8NAD/view?usp=drive_link)
+
 ## 5. Paralelno parkiranje
 
 ### Kaj uporabnik želi narediti:
 Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
-
+![](https://media.discordapp.net/attachments/1347875655798362123/1391850747531886633/image.png?ex=686d6585&is=686c1405&hm=327544fbedd1367e5fbaccadb3f53b7ef2f2642cef0269fde3da28448f1ac2e2&=&format=webp&quality=lossless)
 ### Koraki izvedbe:
   
 * Uporabnik se ustavi poleg prostega parkirnega prostora.
