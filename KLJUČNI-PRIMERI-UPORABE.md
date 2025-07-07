@@ -14,6 +14,7 @@ Varno in natančno parkirati vozilo v označeno parkirno mesto s pomočjo kamere
 
 ### Rezultat:
 Avto je uspešno parkiran, uporabnik se izogne trkom in ima dodatno samozavest pri parkiranju.
+https://media.discordapp.net/attachments/1347875655798362123/1391852611778510959/image_anonymized_20250707064133.png?ex=686d6742&is=686c15c2&hm=41e5306166b7dad4cbae0a37f00a5c98c00b172af54df94cbeb8ac6fa2f326b1&=&format=webp&quality=lossless&width=472&height=350
 
 ## 2. Manevriranje v ozkem prostoru
 
@@ -42,6 +43,7 @@ Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne c
 * Med vožnjo sistem neprestano spremlja okolico zadaj.
 * Če se med vožnjo pojavi premikajoča ovira (npr. pešec ali kolesar), sistem takoj opozori uporabnika.
 * Prikazana razdalja vožnje pomaga pri orientaciji.
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852598209810556/image_anonymized_20250707064222.png?ex=686d673e&is=686c15be&hm=08d6b161083a42db6c07738acc7148a60252c67eed3e5cf8635f18474f636179&=&format=webp&quality=lossless)
 
 ### Rezultat:
 Uporabnik uspešno in varno izvede vzvratno vožnjo na daljši razdalji brez nevarnosti trka.
@@ -57,7 +59,7 @@ Po prijavi sistem aktivira pogled zadnje kamere.
 Sistem opozori na hitro približujoče se objekte (npr. avto na cesti, kolesarji).
 Uporabnik počaka, dokler sistem ne zazna prostega izhoda.
 Vozilo se varno priključi v promet.
-
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852618615230604/image_anonymized_20250707064104.png?ex=686d6743&is=686c15c3&hm=18d7e7dda03948c7e7ae66b73bcbc68fe533f3df0c1b18b43eddca33c1747b48&=&format=webp&quality=lossless)
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
 
@@ -65,7 +67,7 @@ Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v promet
 
 ### Kaj uporabnik želi narediti:
 Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
-![](https://media.discordapp.net/attachments/1347875655798362123/1391850747531886633/image.png?ex=686d6585&is=686c1405&hm=327544fbedd1367e5fbaccadb3f53b7ef2f2642cef0269fde3da28448f1ac2e2&=&format=webp&quality=lossless)
+
 ### Koraki izvedbe:
   
 * Uporabnik se ustavi poleg prostega parkirnega prostora.
@@ -75,3 +77,4 @@ Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
 
 ### Rezultat:
 Avto je uspešno in pravilno parkiran med vozili, brez dotikov ali poškodb.
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852615167512757/image_anonymized_20250707064158.png?ex=686d6742&is=686c15c2&hm=765cbb1540a27e6d1c46bef6523164198d80baf1e018db937c6d0a5c4853d58c&=&format=webp&quality=lossless)
