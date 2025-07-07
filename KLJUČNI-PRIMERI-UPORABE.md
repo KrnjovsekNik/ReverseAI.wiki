@@ -16,23 +16,7 @@ Varno in natančno parkirati vozilo v označeno parkirno mesto s pomočjo kamere
 Avto je uspešno parkiran, uporabnik se izogne trkom in ima dodatno samozavest pri parkiranju.
 ![](https://media.discordapp.net/attachments/1347875655798362123/1391852611778510959/image_anonymized_20250707064133.png?ex=686d6742&is=686c15c2&hm=41e5306166b7dad4cbae0a37f00a5c98c00b172af54df94cbeb8ac6fa2f326b1&=&format=webp&quality=lossless)
 
-## 2. Manevriranje v ozkem prostoru
-
-### Kaj uporabnik želi narediti:
-Manevrirati vozilo na tesnem prostoru (npr. v garaži ali dvorišču), kjer je povečano tveganje za trk.
-
-### Koraki izvedbe:
-
-* Po prijavi sistem v ozadju zazna aktivnost kamere in omogoči vizualno podporo.
-* Uporabnik se začne premikati vzvratno v več korakih (naprej-nazaj).
-* Program stalno spremlja spremembe razdalje do najbližjih objektov.
-* Opozarja na bližino stebrov ali drugih ovir.
-* Sistem sproti osvežuje prikaz poti in bližine.
-
-### Rezultat:
-Uporabnik uspešno izvede kompleksno manevriranje brez stika z okolico.
-
-## 3. Vzvratna vožnja na daljši razdalji
+## 2. Vzvratna vožnja na daljši razdalji
 
 ### Kaj uporabnik želi narediti:
 Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne ceste.
@@ -48,7 +32,7 @@ Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne c
 ### Rezultat:
 Uporabnik uspešno in varno izvede vzvratno vožnjo na daljši razdalji brez nevarnosti trka.
 
-## 4. Speljevanje na cesto
+## 3. Speljevanje na cesto
 
 ### Kaj uporabnik želi narediti:
 Vzvratno zapeljati s parkirnega mesta (ali dvorišče in podobno) nazaj na prometno cesto brez trka v pešce ali vozila.
@@ -63,7 +47,7 @@ Vozilo se varno priključi v promet.
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
 
-## 5. Paralelno parkiranje
+## 4. Paralelno parkiranje
 
 ### Kaj uporabnik želi narediti:
 Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
@@ -78,3 +62,19 @@ Izvesti natančno paralelno parkiranje med dvema voziloma ali ob robniku.
 ### Rezultat:
 Avto je uspešno in pravilno parkiran med vozili, brez dotikov ali poškodb.
 ![](https://media.discordapp.net/attachments/1347875655798362123/1391852615167512757/image_anonymized_20250707064158.png?ex=686d6742&is=686c15c2&hm=765cbb1540a27e6d1c46bef6523164198d80baf1e018db937c6d0a5c4853d58c&=&format=webp&quality=lossless)
+
+## 5. Manevriranje v ozkem prostoru
+
+### Kaj uporabnik želi narediti:
+Manevrirati vozilo na tesnem prostoru (npr. v garaži ali dvorišču), kjer je povečano tveganje za trk.
+
+### Koraki izvedbe:
+
+* Po prijavi sistem v ozadju zazna aktivnost kamere in omogoči vizualno podporo.
+* Uporabnik se začne premikati vzvratno v več korakih (naprej-nazaj).
+* Program stalno spremlja spremembe razdalje do najbližjih objektov.
+* Opozarja na bližino stebrov ali drugih ovir.
+* Sistem sproti osvežuje prikaz poti in bližine.
+
+### Rezultat:
+Uporabnik uspešno izvede kompleksno manevriranje brez stika z okolico.
