@@ -14,7 +14,7 @@ Varno in natančno parkirati vozilo v označeno parkirno mesto s pomočjo kamere
 
 ### Rezultat:
 Avto je uspešno parkiran, uporabnik se izogne trkom in ima dodatno samozavest pri parkiranju.
-https://media.discordapp.net/attachments/1347875655798362123/1391852611778510959/image_anonymized_20250707064133.png?ex=686d6742&is=686c15c2&hm=41e5306166b7dad4cbae0a37f00a5c98c00b172af54df94cbeb8ac6fa2f326b1&=&format=webp&quality=lossless&width=472&height=350
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852611778510959/image_anonymized_20250707064133.png?ex=686d6742&is=686c15c2&hm=41e5306166b7dad4cbae0a37f00a5c98c00b172af54df94cbeb8ac6fa2f326b1&=&format=webp&quality=lossless)
 
 ## 2. Manevriranje v ozkem prostoru
 
