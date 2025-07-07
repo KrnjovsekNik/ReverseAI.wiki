@@ -81,3 +81,5 @@ Manevrirati vozilo na tesnem prostoru (npr. v garaži ali dvorišču), kjer je p
 
 ### Rezultat:
 Uporabnik uspešno izvede kompleksno manevriranje brez stika z okolico.
+
+![](https://media.discordapp.net/attachments/1347875655798362123/1391851642596491365/image.png?ex=686d665a&is=686c14da&hm=5ff7160f172ec9e2c93d2198f72057e60fbf11dbc8c50e5974dcbf11e96953c5&=&format=webp&quality=lossless)
