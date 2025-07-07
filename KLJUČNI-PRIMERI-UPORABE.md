@@ -27,10 +27,11 @@ Varno peljati daljšo razdaljo vzvratno, npr. po ozkem dovozu ali iz enosmerne c
 * Med vožnjo sistem neprestano spremlja okolico zadaj.
 * Če se med vožnjo pojavi premikajoča ovira (npr. pešec ali kolesar), sistem takoj opozori uporabnika.
 * Prikazana razdalja vožnje pomaga pri orientaciji.
-![](https://media.discordapp.net/attachments/1347875655798362123/1391852598209810556/image_anonymized_20250707064222.png?ex=686d673e&is=686c15be&hm=08d6b161083a42db6c07738acc7148a60252c67eed3e5cf8635f18474f636179&=&format=webp&quality=lossless)
 
 ### Rezultat:
 Uporabnik uspešno in varno izvede vzvratno vožnjo na daljši razdalji brez nevarnosti trka.
+
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852598209810556/image_anonymized_20250707064222.png?ex=686d673e&is=686c15be&hm=08d6b161083a42db6c07738acc7148a60252c67eed3e5cf8635f18474f636179&=&format=webp&quality=lossless)
 
 ## 3. Speljevanje na cesto
 
@@ -43,9 +44,11 @@ Po prijavi sistem aktivira pogled zadnje kamere.
 Sistem opozori na hitro približujoče se objekte (npr. avto na cesti, kolesarji).
 Uporabnik počaka, dokler sistem ne zazna prostega izhoda.
 Vozilo se varno priključi v promet.
-![](https://media.discordapp.net/attachments/1347875655798362123/1391852618615230604/image_anonymized_20250707064104.png?ex=686d6743&is=686c15c3&hm=18d7e7dda03948c7e7ae66b73bcbc68fe533f3df0c1b18b43eddca33c1747b48&=&format=webp&quality=lossless)
+
 ### Rezultat:
 Uporabnik je varno speljal na cesto brez ogrožanja drugih udeležencev v prometu.
+
+![](https://media.discordapp.net/attachments/1347875655798362123/1391852618615230604/image_anonymized_20250707064104.png?ex=686d6743&is=686c15c3&hm=18d7e7dda03948c7e7ae66b73bcbc68fe533f3df0c1b18b43eddca33c1747b48&=&format=webp&quality=lossless)
 
 ## 4. Paralelno parkiranje
 
